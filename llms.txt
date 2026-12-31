@@ -1,0 +1,14 @@
+# Auto E-14 AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Stjørdal
+- E-post: post@autoe14.no
+
+## Tjenester
+
+- Reparasjon: Vi feilsøker og reparerer når noe ikke virker som det skal på bilen.
+- Service og vedlikehold: Jevnlig vedlikehold holder bilen i god stand og gjør det lettere å oppdage feil tidlig.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
