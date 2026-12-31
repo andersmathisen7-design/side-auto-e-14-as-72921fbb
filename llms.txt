@@ -6,7 +6,7 @@
 
 ## Tjenester
 
-- Reparasjon: Vi feilsøker og reparerer når noe ikke virker som det skal på bilen.
+- Reparasjon: Merker du lyder, varsellamper eller at bilen oppfører seg annerledes, feilsøker vi og reparerer det som er galt.
 - Service og vedlikehold: Jevnlig vedlikehold holder bilen i god stand og gjør det lettere å oppdage feil tidlig.
 
 ## Om nettsiden
